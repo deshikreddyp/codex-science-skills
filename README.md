@@ -1,6 +1,6 @@
 # Codex Science Skills
 
-Private source-of-truth repository for D. Putluru's reusable Codex workflows.
+Reusable workflows for scientific-computing post-processing, Slurm job preparation, and technical documentation. The repository packages domain-specific instructions with validation scripts so common analysis tasks can be performed consistently.
 
 ## Skills
 
@@ -11,9 +11,9 @@ Private source-of-truth repository for D. Putluru's reusable Codex workflows.
 - `slurm-job-submission`: reliable RCAC Slurm scripts, validation, submission, and troubleshooting.
 - `tex-notes`: compact `short-note-tex` briefs and explanatory `long-note-tex` scientific documentation.
 
-## Local installation
+## Local use
 
-Codex discovers global personal skills under `$HOME/.agents/skills`. Keep this repository as the canonical checkout and symlink each skill directory:
+Codex discovers personal skills under `$HOME/.agents/skills`. To use a local checkout, symlink the skill directories into that location:
 
 ```bash
 mkdir -p "$HOME/.agents/skills"
@@ -23,13 +23,13 @@ for skill in "$repo"/.agents/skills/*; do
 done
 ```
 
-Update the local checkout explicitly:
+Update the checkout explicitly:
 
 ```bash
 git -C "$HOME/.local/share/codex-science-skills" pull --ff-only
 ```
 
-Codex normally detects local changes. Restart Codex if an updated skill does not appear.
+Restart Codex if an updated skill does not appear.
 
 ## Validation
 
@@ -46,4 +46,6 @@ python .agents/skills/csf-flow-postprocess/scripts/test_fenics_h5_end_to_end.py
 python .agents/skills/drug-transport-postprocess/scripts/test_fenics_h5_end_to_end.py
 ```
 
-Simulation results, depot data, generated figures, credentials, plugin caches, and OpenAI-provided system skills do not belong in this repository.
+## Repository scope
+
+Simulation results, proprietary data, generated figures, credentials, plugin caches, and OpenAI-provided system skills do not belong in this repository. Each workflow should state its inputs, outputs, assumptions, and validation procedure.

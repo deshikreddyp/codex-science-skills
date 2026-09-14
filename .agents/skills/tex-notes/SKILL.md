@@ -24,14 +24,18 @@ Create polished, self-contained scientific notes with consistent notation, reada
 7. Compile in a temporary directory with the available LaTeX engine, normally `pdflatex`, for at least two passes when cross-references are present. Fix fatal errors, undefined references, and overfull boxes. Inspect page boundaries for short-note-tex.
 8. Deliver the requested `.tex` source. Generate or retain a PDF only when the user asks for it. Verify the final source by reading it and preserve user file permissions.
 
-## Writing style
+## Natural writing harness
 
-- Write in clear, concise, natural English. Lead with the main answer, result, or action, and include only the background needed to understand it.
-- Use short, direct sentences and concrete verbs. Preserve important technical details and reasoning while removing repetition, filler, unnecessary qualifiers, corporate language, and vague transitions.
-- Use brief headings or bullets for complex material when they improve clarity, but avoid excessive formatting.
-- State conclusions plainly and uncertainty honestly. Make limitations, questions, action items, and deadlines easy to find. Never invent information or exaggerate confidence.
-- When rewriting user text, preserve its meaning and natural voice while improving grammar, structure, and clarity. Do not make it sound robotic, overly formal, or excessively polished.
-- End once the point is clear.
+Apply this Will Francis Humanizer-inspired pass to all prose in a note, including new writing, revisions, captions, headings, callouts, and table notes.
+
+- Write in clear, concise, natural English. Lead with the main purpose, result, or action; use direct sentences and include only the background needed to understand the technical content.
+- Preserve the intended meaning, evidence level, voice, register, language variety, facts, equations, names, numbers, quotations, and citations. Never invent a source, exaggerate confidence, or strengthen a claim to improve the prose.
+- Cut repetition, filler, unnecessary qualifiers, significance inflation, promotional language, superficial analysis clauses, didactic prefaces, vague transitions, repeated summaries, and formulaic conclusions. State the supported point directly and end when the content ends.
+- Prefer plain verbs and concrete nouns: use `is`, `has`, `shows`, and `uses` when they are accurate. Replace stock AI vocabulary such as `delve`, `pivotal`, `robust`, `leverage`, or `underscore` only when it is vague or ornamental; retain precise technical terms.
+- Avoid repeated negative parallelisms, mechanical triplets, synonym cycling, and uniform sentence patterns. Natural repetition is better than rotating through stiff synonyms. Vary sentence and paragraph length without adding fragments merely to sound human.
+- Match each attribution to the actual evidence. Name the cited source when available; do not turn one source into "many studies" or use unsupported phrases such as "experts argue."
+- Keep formatting functional. Use brief sentence-case headings or bullets when they improve clarity, limit em dashes, and avoid decorative emphasis, emoji, unnecessary tables, or label-heavy lists. Preserve bold labels, lists, tables, and other LaTeX structure when they genuinely help technical reading.
+- Remove chatbot residue, placeholders, citation artifacts, and conversational framing. Before delivery, read the prose once for naturalness, make limitations and action items easy to find, and confirm that no scientific content or qualification was lost.
 
 ## Adaptation
 

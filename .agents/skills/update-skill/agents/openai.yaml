@@ -1,0 +1,4 @@
+interface:
+  display_name: "Update Skill"
+  short_description: "Modify a codex-science-skills skill and publish it to GitHub"
+  default_prompt: "Use $update-skill to modify a skill and publish the change to GitHub."

@@ -10,6 +10,7 @@ Reusable workflows for scientific-computing post-processing, Slurm job preparati
 - `paper-style-rewrite`: scientific-paper rewriting under Gomez Lab style gates.
 - `slurm-job-submission`: reliable RCAC Slurm scripts, validation, submission, and troubleshooting.
 - `tex-notes`: compact `short-note-tex` briefs and explanatory `long-note-tex` scientific documentation.
+- `update-skill`: modify a skill in this repo (or add a new one) and publish the change to GitHub.
 
 ## Local use
 

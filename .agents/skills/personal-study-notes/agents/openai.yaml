@@ -1,0 +1,4 @@
+interface:
+  display_name: "Personal Study Notes"
+  short_description: "Clear notes with your emphasis and handwritten style"
+  default_prompt: "Use $personal-study-notes to turn this material into clean notes, preserving its key details and emphasis."

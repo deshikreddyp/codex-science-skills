@@ -1,0 +1,4 @@
+interface:
+  display_name: "Initialize Workspace"
+  short_description: "Create a lean Git-first Codex workspace"
+  default_prompt: "Use $initialize-workspace to initialize this workspace from my problem statement and provided resources."
